@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moroccan Dynasty</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f8f8f8;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+        }
+        header {
+            background-color: #c0392b;
+            color: white;
+            padding: 10px 0;
+            text-align: center;
+        }
+        h1 {
+            margin: 0;
+        }
+        .menu {
+            margin-top: 20px;
+        }
+        .course, .salad {
+            background-color: #ecf0f1;
+            border: 1px solid #bdc3c7;
+            border-radius: 5px;
+            margin: 10px 0;
+            padding: 15px;
+        }
+        footer {
+            margin-top: 20px;
+            text-align: center;
+            font-size: 0.8em;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Welcome to Moroccan Dynasty</h1>
+    <p>Experience the rich flavors of Moroccan cuisine</p>
+</header>
+
+<div class="menu">
+    <h2>Main Courses</h2>
+    <div class="course">1. Tagine of Lamb with Apricots</div>
+    <div class="course">2. Chicken Tagine with Preserved Lemons</div>
+    <div class="course">3. Couscous with Seven Vegetables</div>
+    <div class="course">4. Harira Soup</div>
+    <div class="course">5. Moroccan Meatballs</div>
+    <div class="course">6. Grilled Fish with Chermoula</div>
+    <div class="course">7. B'stilla (Pigeon Pie)</div>
+    <div class="course">8. Vegetable Tagine</div>
+    <div class="course">9. Lamb Chops with Mint Sauce</div>
+    <div class="course">10. Chicken Pastilla</div>
+    <div class="course">11. Beef Tagine with Prunes</div>
+    <div class="course">12. Spicy Moroccan Sausage</div>
+
+    <h2>Salads</h2>
+    <div class="salad">1. Moroccan Carrot Salad</div>
+    <div class="salad">2. Zaalouk (Eggplant Salad)</div>
+    <div class="salad">3. Fattoush Salad</div>
+</div>
+
+<footer>
+    <p>&copy; 2023 Moroccan Dynasty. All rights reserved.</p>
+</footer>
+
+<script>
+    // Error handling example
+    try {
+        // Simulating a potential error
+        let menuItems = document.querySelectorAll('.course, .salad');
+        if (menuItems.length === 0) {
+            throw new Error("No menu items found.");
+        }
+    } catch (error) {
+        console.error("An error occurred: ", error.message);
+        alert("There was an issue loading the menu. Please try again later.");
+    }
+</script>
+
+</body>
+</html>
